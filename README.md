@@ -14,3 +14,32 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+# 우송희
+
+## About mi
+- 🏫 I'm studying in the Hankuk University of Foreign Studies
+    - First Major, Translation and Interpretation in Spanish
+    - Dobule Major, Computer Engineering
+- 🎓 I'll graduate in 2027
+
+## 🗣 Speaking Languages
+- Korean
+- Spanish
+- English 
+
+## 🖥 Computer Languages
+- PYTHON
+- Java script
+- C++
+
+## 🛠 Tools
+- Git/ Github
+- VS code
+- Visual Studio
+
+### 📪 Contact
+- Email: woosoh01@gmail.com
+- Notion: dnthdgml8@hufs.ac.kr
+
+  
