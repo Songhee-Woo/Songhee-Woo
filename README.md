@@ -13,7 +13,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi! This's Songhee-Woo
+# Hi! This is Songhee-Woo
 
 ## About mi
 - 🏫 I'm studying in the Hankuk University of Foreign Studies
